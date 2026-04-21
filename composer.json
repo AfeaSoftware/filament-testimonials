@@ -2,7 +2,7 @@
     "name": "afea/filament-testimonials",
     "description": "Testimonials module for the Afea Filament CMS package ecosystem: customer quotes with optional photo and video testimonials.",
     "type": "library",
-    "license": "proprietary",
+    "license": "MIT",
     "keywords": [
         "afea",
         "laravel",
